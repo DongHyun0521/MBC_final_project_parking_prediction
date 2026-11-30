@@ -1,3 +1,5 @@
 *.csv
 *.xlsx
 *.pkl
+__pycache__/
+*.pyc
